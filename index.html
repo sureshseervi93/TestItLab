@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TESTlabs — Periodic Table &amp; Interactive Science Simulators</title>
+    <meta
+      name="description"
+      content="Explore an interactive 118-element Periodic Table alongside playable 2D Chemistry, Physics, and Aeroponic Farming simulators directly in your browser."
+    />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <script src="js/theme.js"></script>
+    <link rel="stylesheet" href="css/global.css" />
+    <link rel="stylesheet" href="css/periodic-table.css" />
+  </head>
+  <body data-base="." data-page="home">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header id="site-header"></header>
+
+    <main id="main-content">
+      <section class="hub-hero">
+        <div class="container">
+          <span class="hub-hero__eyebrow">Interactive Browser Labs &amp; Elements</span>
+          <h1 class="hub-hero__title">Play With Science. Break Nothing.</h1>
+          <p class="hub-hero__subtitle">
+            Explore all 118 elements in our interactive Periodic Table and launch 2D Chemistry,
+            Physics, and Aeroponic Farming labs right in your browser.
+          </p>
+          <div style="margin-top: var(--space-4); display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
+            <a class="btn btn-primary btn-sm" href="#periodic-table">Periodic Table (118) &darr;</a>
+            <a class="btn btn-secondary btn-sm" href="#hub-catalog">Launch Simulators &darr;</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Periodic Table of Elements -->
+      <section id="periodic-table" class="ptable-section" aria-labelledby="ptable-heading">
+        <div class="container">
+          <div class="ptable-header">
+            <div>
+              <h2 id="ptable-heading" class="ptable-title">Interactive Periodic Table of Elements</h2>
+              <p class="ptable-subtitle">
+                Tap any element to inspect its atomic properties, melting point, and lab reactivity.
+                Dots mark elements featured in our 2D Chemical Lab.
+              </p>
+            </div>
+            <div class="ptable-search-wrap">
+              <label for="ptable-search" class="sr-only">Filter elements</label>
+              <input
+                id="ptable-search"
+                class="ptable-search"
+                type="search"
+                placeholder="Filter elements (e.g. Na, Gold, 29)..."
+                autocomplete="off"
+              />
+            </div>
+          </div>
+
+          <div
+            id="ptable-legend"
+            class="ptable-legend"
+            role="group"
+            aria-label="Filter elements by family"
+          ></div>
+
+          <div id="el-inspector" class="el-inspector" aria-live="polite"></div>
+
+          <div class="ptable-scroll" role="region" aria-label="Periodic Table Grid">
+            <div id="ptable-grid" class="ptable-grid"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Ad Slot: Leaderboard -->
+      <section class="ad-wrapper" aria-label="Advertisement Space">
+        <div class="container">
+          <div class="ad-slot ad-slot--leaderboard" data-ad-slot="leaderboard">
+            <span class="ad-slot__label">Ad Slot: Leaderboard (728&times;90 / 320&times;100)</span>
+            <span>Reserved container height prevents cumulative layout shift (CLS)</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Simulators Hub Grid -->
+      <section id="hub-catalog" aria-labelledby="hub-catalog-heading" style="padding-bottom: var(--space-10);">
+        <div class="container">
+          <h2 id="hub-catalog-heading" class="ptable-title" style="margin-bottom: var(--space-4);">
+            Interactive Simulators
+          </h2>
+
+          <div class="filter-bar">
+            <div
+              id="filter-pills"
+              class="filter-pills"
+              role="group"
+              aria-label="Filter simulators by category"
+            ></div>
+            <div id="hub-count" class="hub-count" aria-live="polite">Loading labs...</div>
+          </div>
+
+          <div id="sim-grid" class="sim-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer"></footer>
+
+    <script defer src="js/layout.js"></script>
+    <script defer src="js/hub.js"></script>
+    <script defer src="js/elements-data.js"></script>
+    <script defer src="js/periodic-table.js"></script>
+  </body>
+</html>
